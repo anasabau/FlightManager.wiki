@@ -1,0 +1,8 @@
+# Discussions
+
+This page is intended for project discussions, such as uncertainties, feature requests and other debates. Once they are approved or rejected they will put on issues or simply deleted.
+
+
+## Questions:
+
+* Should Itinerary_Flights join table have a OneToMany or ManyToMany relationship? (see diagrams folder)
