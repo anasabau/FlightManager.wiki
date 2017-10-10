@@ -6,3 +6,4 @@ This page is intended for project discussions, such as uncertainties, feature re
 ## Questions:
 
 * Should Itinerary_Flights join table have a OneToMany or ManyToMany relationship? (see diagrams folder)
+* How and when should we do transactions (begin and commit)? After each insert? After more inserts?
