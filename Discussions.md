@@ -5,7 +5,8 @@ This page is intended for project discussions, such as uncertainties, feature re
 
 ## Questions:
 
-*  Should Itinerary_Flights join table have a OneToMany or ManyToMany relationship? (see diagrams folder). ***
+*  Should Itinerary_Flights join table have a OneToMany or ManyToMany relationship? (see diagrams folder). 
+***
 
  Could go both ways, not to implement it is easier and does not introduce any problems, will skip, at least for now.
 * How and when should we do transactions (begin and commit)? After each insert? After more inserts? - Does JTA eliminate the need of taking care of transactions?
