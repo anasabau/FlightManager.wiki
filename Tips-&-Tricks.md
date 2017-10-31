@@ -30,3 +30,43 @@ A a // will not be instantiated by CDI
 }
 
 ------------ End of example
+
+
+
+---------- HOW to resolve CDI ambiguous dependency
+
+If you have a interface
+
+interface Interf{ }
+
+and two CDI beans that implement the interface:
+@Dependent
+class A implements Interf {}
+
+@Dependent
+class B implements Interf {}
+
+there will be problems when you try to inject:
+
+class Client{
+@Inject
+Intef f
+}
+
+So you can annotate the classes with @Named("Name") and tell the injection point which one to use:
+
+@Dependent
+@Named("ClassA")
+class A implements Interf {}
+
+@Dependent
+@Named("ClassB")
+class B implements Interf {}
+
+
+class Client{
+@Inject @Named("ClassA")
+Intef f
+}
+
+---------end of example
